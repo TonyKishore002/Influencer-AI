@@ -1,0 +1,1 @@
+"""STAINCY backend package."""

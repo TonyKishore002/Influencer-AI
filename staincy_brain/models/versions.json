@@ -1,0 +1,49 @@
+{
+  "updated_at": "2026-11-29T16:37:35.342200+00:00",
+  "versions": [
+    {
+      "version_id": "ver_qwen3_4b_base",
+      "model_name": "qwen3:4b",
+      "base_model": "Qwen/Qwen3-4B",
+      "runtime": "ollama",
+      "quantization": "Q4_K_M",
+      "status": "Base",
+      "config": {
+        "num_ctx": 4096,
+        "temperature": 0.7,
+        "supports_tools": true
+      },
+      "dataset_versions": [],
+      "training_config": {},
+      "evaluation_summary": {},
+      "artifact_location": "ollama://qwen3:4b",
+      "experiment_id": null,
+      "trained_at": null,
+      "notes": "Primary recommended Apache 2.0 open-weight Brain foundation model for 16 GB RAM laptops.",
+      "created_at": "2026-11-29T04:12:17.048201+00:00",
+      "updated_at": "2026-11-29T04:12:17.048201+00:00"
+    },
+    {
+      "version_id": "ver_llama3_2_3b_base",
+      "model_name": "llama3.2:3b",
+      "base_model": "meta-llama/Llama-3.2-3B-Instruct",
+      "runtime": "ollama",
+      "quantization": "Q4_K_M",
+      "status": "Approved",
+      "config": {
+        "num_ctx": 4096,
+        "temperature": 0.7,
+        "supports_tools": true
+      },
+      "dataset_versions": [],
+      "training_config": {},
+      "evaluation_summary": {},
+      "artifact_location": "ollama://llama3.2:3b",
+      "experiment_id": null,
+      "trained_at": null,
+      "notes": "Pre-installed local Ollama baseline model verified on host hardware.",
+      "created_at": "2026-11-29T04:12:17.048201+00:00",
+      "updated_at": "2026-11-29T04:12:17.048201+00:00"
+    }
+  ]
+}

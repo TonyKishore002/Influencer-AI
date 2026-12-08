@@ -1,0 +1,9 @@
+[project]
+name = "staincy-backend"
+version = "0.1.0"
+description = "STAINCY Phase 1 Core Life System Backend"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]
